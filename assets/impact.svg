@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="172" viewBox="0 0 900 172" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono','Liberation Mono','Courier New',monospace" xml:space="preserve">
+<style>
+text{font-family:'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono','Liberation Mono','Courier New',monospace;white-space:pre}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes od0{0%,5.556%{transform:translateY(0);animation-timing-function:steps(10,end)}24.444%,100%{transform:translateY(-500px)}}.od0{animation:od0 9.0s infinite}@keyframes bar0{0%,5.556%{transform:scaleX(0)}24.444%,100%{transform:scaleX(1)}}.bar0{animation:bar0 9.0s infinite;transform-box:fill-box;transform-origin:left}@keyframes gl0{0%,24.444%{opacity:0}26.667%{opacity:.9}34.444%,100%{opacity:.15}}.gl0{animation:gl0 9.0s infinite}
+@keyframes od1{0%,8.889%{transform:translateY(0);animation-timing-function:steps(10,end)}27.778%,100%{transform:translateY(-500px)}}.od1{animation:od1 9.0s infinite}@keyframes bar1{0%,8.889%{transform:scaleX(0)}27.778%,100%{transform:scaleX(1)}}.bar1{animation:bar1 9.0s infinite;transform-box:fill-box;transform-origin:left}@keyframes gl1{0%,27.778%{opacity:0}30.000%{opacity:.9}37.778%,100%{opacity:.15}}.gl1{animation:gl1 9.0s infinite}
+@keyframes od2{0%,12.222%{transform:translateY(0);animation-timing-function:steps(10,end)}31.111%,100%{transform:translateY(-500px)}}.od2{animation:od2 9.0s infinite}@keyframes bar2{0%,12.222%{transform:scaleX(0)}31.111%,100%{transform:scaleX(1)}}.bar2{animation:bar2 9.0s infinite;transform-box:fill-box;transform-origin:left}@keyframes gl2{0%,31.111%{opacity:0}33.333%{opacity:.9}41.111%,100%{opacity:.15}}.gl2{animation:gl2 9.0s infinite}
+@keyframes od3{0%,15.556%{transform:translateY(0);animation-timing-function:steps(10,end)}34.444%,100%{transform:translateY(-500px)}}.od3{animation:od3 9.0s infinite}@keyframes bar3{0%,15.556%{transform:scaleX(0)}34.444%,100%{transform:scaleX(1)}}.bar3{animation:bar3 9.0s infinite;transform-box:fill-box;transform-origin:left}@keyframes gl3{0%,34.444%{opacity:0}36.667%{opacity:.9}44.444%,100%{opacity:.15}}.gl3{animation:gl3 9.0s infinite}
+</style>
+<defs><filter id="glow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="glow2" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><clipPath id="oc0"><rect x="0" y="60" width="213" height="52"/></clipPath><clipPath id="oc1"><rect x="229" y="60" width="213" height="52"/></clipPath><clipPath id="oc2"><rect x="458" y="60" width="213" height="52"/></clipPath><clipPath id="oc3"><rect x="687" y="60" width="213" height="52"/></clipPath></defs><g>
+<rect x="0.5" y="0.5" width="213" height="171" rx="10" fill="#060b07" stroke="#00ff41" stroke-opacity=".35"/>
+<rect class="gl0" style="opacity:0" x="0.5" y="0.5" width="213" height="171" rx="10" fill="none" stroke="#00ff41" stroke-width="2" filter="url(#glow)"/>
+<path d="M8.5,20.5 V8.5 H20.5 M193.5,8.5 H205.5 V20.5 M205.5,151.5 V163.5 H193.5 M20.5,163.5 H8.5 V151.5" fill="none" stroke="#00ff41" stroke-width="1.5" opacity="0.8"/>
+<text x="107.0" y="38" text-anchor="middle" font-size="10.5" font-weight="700" letter-spacing="2" fill="#00ff41">VULNERABILITIES FOUND</text>
+<g clip-path="url(#oc0)"><g class="od0" font-size="38" font-weight="800" fill="#e8ffec" filter="url(#glow2)"><text x="107.0" y="100" text-anchor="middle">0</text><text x="107.0" y="150" text-anchor="middle">1,900</text><text x="107.0" y="200" text-anchor="middle">3,600</text><text x="107.0" y="250" text-anchor="middle">5,100</text><text x="107.0" y="300" text-anchor="middle">6,400</text><text x="107.0" y="350" text-anchor="middle">7,500</text><text x="107.0" y="400" text-anchor="middle">8,400</text><text x="107.0" y="450" text-anchor="middle">9,100</text><text x="107.0" y="500" text-anchor="middle">9,600</text><text x="107.0" y="550" text-anchor="middle">9,900</text><text x="107.0" y="600" text-anchor="middle">10,000+</text></g></g>
+<rect x="22.5" y="122" width="169" height="4" rx="2" fill="#00ff41" fill-opacity=".15"/>
+<rect class="bar0" x="22.5" y="122" width="169" height="4" rx="2" fill="#00ff41"/>
+<text x="107.0" y="148" text-anchor="middle" font-size="10.5" letter-spacing=".5" fill="#8fb39a">found · triaged · reported</text>
+</g><g>
+<rect x="229.5" y="0.5" width="213" height="171" rx="10" fill="#060b07" stroke="#00e5ff" stroke-opacity=".35"/>
+<rect class="gl1" style="opacity:0" x="229.5" y="0.5" width="213" height="171" rx="10" fill="none" stroke="#00e5ff" stroke-width="2" filter="url(#glow)"/>
+<path d="M237.5,20.5 V8.5 H249.5 M422.5,8.5 H434.5 V20.5 M434.5,151.5 V163.5 H422.5 M249.5,163.5 H237.5 V151.5" fill="none" stroke="#00e5ff" stroke-width="1.5" opacity="0.8"/>
+<text x="336.0" y="38" text-anchor="middle" font-size="10.5" font-weight="700" letter-spacing="2" fill="#00e5ff">LOSSES PREVENTED</text>
+<g clip-path="url(#oc1)"><g class="od1" font-size="38" font-weight="800" fill="#e8ffec" filter="url(#glow2)"><text x="336.0" y="100" text-anchor="middle">$0</text><text x="336.0" y="150" text-anchor="middle">$1.9M</text><text x="336.0" y="200" text-anchor="middle">$3.6M</text><text x="336.0" y="250" text-anchor="middle">$5.1M</text><text x="336.0" y="300" text-anchor="middle">$6.4M</text><text x="336.0" y="350" text-anchor="middle">$7.5M</text><text x="336.0" y="400" text-anchor="middle">$8.4M</text><text x="336.0" y="450" text-anchor="middle">$9.1M</text><text x="336.0" y="500" text-anchor="middle">$9.6M</text><text x="336.0" y="550" text-anchor="middle">$9.9M</text><text x="336.0" y="600" text-anchor="middle">$10M+</text></g></g>
+<rect x="251.5" y="122" width="169" height="4" rx="2" fill="#00e5ff" fill-opacity=".15"/>
+<rect class="bar1" x="251.5" y="122" width="169" height="4" rx="2" fill="#00e5ff"/>
+<text x="336.0" y="148" text-anchor="middle" font-size="10.5" letter-spacing=".5" fill="#8fb39a">for enterprise &amp; banking</text>
+</g><g>
+<rect x="458.5" y="0.5" width="213" height="171" rx="10" fill="#060b07" stroke="#ffb000" stroke-opacity=".35"/>
+<rect class="gl2" style="opacity:0" x="458.5" y="0.5" width="213" height="171" rx="10" fill="none" stroke="#ffb000" stroke-width="2" filter="url(#glow)"/>
+<path d="M466.5,20.5 V8.5 H478.5 M651.5,8.5 H663.5 V20.5 M663.5,151.5 V163.5 H651.5 M478.5,163.5 H466.5 V151.5" fill="none" stroke="#ffb000" stroke-width="1.5" opacity="0.8"/>
+<text x="565.0" y="38" text-anchor="middle" font-size="10.5" font-weight="700" letter-spacing="2" fill="#ffb000">SECURITY ASSESSMENTS</text>
+<g clip-path="url(#oc2)"><g class="od2" font-size="38" font-weight="800" fill="#e8ffec" filter="url(#glow2)"><text x="565.0" y="100" text-anchor="middle">0</text><text x="565.0" y="150" text-anchor="middle">3</text><text x="565.0" y="200" text-anchor="middle">6</text><text x="565.0" y="250" text-anchor="middle">8</text><text x="565.0" y="300" text-anchor="middle">10</text><text x="565.0" y="350" text-anchor="middle">12</text><text x="565.0" y="400" text-anchor="middle">14</text><text x="565.0" y="450" text-anchor="middle">15</text><text x="565.0" y="500" text-anchor="middle">16</text><text x="565.0" y="550" text-anchor="middle">17</text><text x="565.0" y="600" text-anchor="middle">17+</text></g></g>
+<rect x="480.5" y="122" width="169" height="4" rx="2" fill="#ffb000" fill-opacity=".15"/>
+<rect class="bar2" x="480.5" y="122" width="169" height="4" rx="2" fill="#ffb000"/>
+<text x="565.0" y="148" text-anchor="middle" font-size="10.5" letter-spacing=".5" fill="#8fb39a">web · api · network · cloud</text>
+</g><g>
+<rect x="687.5" y="0.5" width="213" height="171" rx="10" fill="#060b07" stroke="#ff2a4d" stroke-opacity=".35"/>
+<rect class="gl3" style="opacity:0" x="687.5" y="0.5" width="213" height="171" rx="10" fill="none" stroke="#ff2a4d" stroke-width="2" filter="url(#glow)"/>
+<path d="M695.5,20.5 V8.5 H707.5 M880.5,8.5 H892.5 V20.5 M892.5,151.5 V163.5 H880.5 M707.5,163.5 H695.5 V151.5" fill="none" stroke="#ff2a4d" stroke-width="1.5" opacity="0.8"/>
+<text x="794.0" y="38" text-anchor="middle" font-size="10.5" font-weight="700" letter-spacing="2" fill="#ff2a4d">YEARS IN THE FIELD</text>
+<g clip-path="url(#oc3)"><g class="od3" font-size="38" font-weight="800" fill="#e8ffec" filter="url(#glow2)"><text x="794.0" y="100" text-anchor="middle">0</text><text x="794.0" y="150" text-anchor="middle">1</text><text x="794.0" y="200" text-anchor="middle">2</text><text x="794.0" y="250" text-anchor="middle">3</text><text x="794.0" y="300" text-anchor="middle">4</text><text x="794.0" y="350" text-anchor="middle">5</text><text x="794.0" y="400" text-anchor="middle">5</text><text x="794.0" y="450" text-anchor="middle">6</text><text x="794.0" y="500" text-anchor="middle">6</text><text x="794.0" y="550" text-anchor="middle">7</text><text x="794.0" y="600" text-anchor="middle">7+</text></g></g>
+<rect x="709.5" y="122" width="169" height="4" rx="2" fill="#ff2a4d" fill-opacity=".15"/>
+<rect class="bar3" x="709.5" y="122" width="169" height="4" rx="2" fill="#ff2a4d"/>
+<text x="794.0" y="148" text-anchor="middle" font-size="10.5" letter-spacing=".5" fill="#8fb39a">and still hunting</text>
+</g></svg>

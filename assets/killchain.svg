@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="214" viewBox="0 0 900 214" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono','Liberation Mono','Courier New',monospace" xml:space="preserve">
+<style>
+text{font-family:'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono','Liberation Mono','Courier New',monospace;white-space:pre}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes prog{0%,5.556%{stroke-dashoffset:744}72.222%,94.444%{stroke-dashoffset:0;opacity:1}97.778%,100%{stroke-dashoffset:0;opacity:0}}
+.prog{stroke-dasharray:744;animation:prog 9.0s linear infinite}
+@keyframes pkt{0%,5.556%{transform:translateX(0);opacity:1}72.222%{transform:translateX(744px);opacity:1}74.444%,100%{transform:translateX(744px);opacity:0}}
+.pkt{animation:pkt 9.0s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.flow{stroke-dasharray:4 8;animation:flow 1s linear infinite}
+
+@keyframes on0{0%,5.556%{opacity:0}6.156%,94.444%{opacity:1}97.778%,100%{opacity:0}}.on0{animation:on0 9.0s infinite}@keyframes bu0{0%,5.556%{transform:scale(1);opacity:0}5.856%{transform:scale(1);opacity:1}14.556%,100%{transform:scale(2);opacity:0}}.bu0{animation:bu0 9.0s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes on1{0%,16.667%{opacity:0}17.267%,94.444%{opacity:1}97.778%,100%{opacity:0}}.on1{animation:on1 9.0s infinite}@keyframes bu1{0%,16.667%{transform:scale(1);opacity:0}16.967%{transform:scale(1);opacity:1}25.667%,100%{transform:scale(2);opacity:0}}.bu1{animation:bu1 9.0s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes on2{0%,27.778%{opacity:0}28.378%,94.444%{opacity:1}97.778%,100%{opacity:0}}.on2{animation:on2 9.0s infinite}@keyframes bu2{0%,27.778%{transform:scale(1);opacity:0}28.078%{transform:scale(1);opacity:1}36.778%,100%{transform:scale(2);opacity:0}}.bu2{animation:bu2 9.0s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes on3{0%,38.889%{opacity:0}39.489%,94.444%{opacity:1}97.778%,100%{opacity:0}}.on3{animation:on3 9.0s infinite}@keyframes bu3{0%,38.889%{transform:scale(1);opacity:0}39.189%{transform:scale(1);opacity:1}47.889%,100%{transform:scale(2);opacity:0}}.bu3{animation:bu3 9.0s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes on4{0%,50.000%{opacity:0}50.600%,94.444%{opacity:1}97.778%,100%{opacity:0}}.on4{animation:on4 9.0s infinite}@keyframes bu4{0%,50.000%{transform:scale(1);opacity:0}50.300%{transform:scale(1);opacity:1}59.000%,100%{transform:scale(2);opacity:0}}.bu4{animation:bu4 9.0s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes on5{0%,61.111%{opacity:0}61.711%,94.444%{opacity:1}97.778%,100%{opacity:0}}.on5{animation:on5 9.0s infinite}@keyframes bu5{0%,61.111%{transform:scale(1);opacity:0}61.411%{transform:scale(1);opacity:1}70.111%,100%{transform:scale(2);opacity:0}}.bu5{animation:bu5 9.0s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes on6{0%,72.222%{opacity:0}72.822%,94.444%{opacity:1}97.778%,100%{opacity:0}}.on6{animation:on6 9.0s infinite}@keyframes bu6{0%,72.222%{transform:scale(1);opacity:0}72.522%{transform:scale(1);opacity:1}81.222%,100%{transform:scale(2);opacity:0}}.bu6{animation:bu6 9.0s infinite;transform-box:fill-box;transform-origin:center}
+</style>
+<defs><filter id="glow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="glowL" filterUnits="userSpaceOnUse" x="0" y="0" width="900" height="214"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="pg" gradientUnits="userSpaceOnUse" x1="78" y1="0" x2="822" y2="0"><stop offset="0" stop-color="#00ff41"/><stop offset=".45" stop-color="#ff2a4d"/><stop offset=".75" stop-color="#ffb000"/><stop offset="1" stop-color="#00e5ff"/></linearGradient>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#00ff41" stroke-opacity=".06"/></pattern></defs>
+<rect x=".5" y=".5" width="899" height="213" rx="12" fill="#060b07" stroke="#00ff41" stroke-opacity=".38"/>
+<rect x="1" y="1" width="898" height="212" rx="12" fill="url(#grid)"/>
+<text x="22" y="34" font-size="13" font-weight="800" letter-spacing="3" fill="#00ff41">ATTACK LIFECYCLE</text>
+<text x="222" y="34" font-size="11" letter-spacing="1" fill="#4f7a5a">// how an engagement unfolds</text>
+<text x="878" y="34" text-anchor="end" font-size="11" letter-spacing="1.5" fill="#8fb39a">MITRE ATT&amp;CK ALIGNED</text>
+<line x1="78" y1="102" x2="822" y2="102" stroke="#4f7a5a" stroke-width="2" class="flow"/>
+<line class="prog" x1="78" y1="102" x2="822" y2="102" stroke="url(#pg)" stroke-width="3" filter="url(#glowL)"/>
+<g>
+<polygon class="bu0" style="opacity:0" points="104.0,117.0 78.0,132.0 52.0,117.0 52.0,87.0 78.0,72.0 104.0,87.0" fill="none" stroke="#00ff41" stroke-width="1.5"/>
+<polygon points="104.0,117.0 78.0,132.0 52.0,117.0 52.0,87.0 78.0,72.0 104.0,87.0" fill="#000" stroke="#4f7a5a" stroke-width="1.5"/>
+<g class="on0" style="opacity:0"><polygon points="104.0,117.0 78.0,132.0 52.0,117.0 52.0,87.0 78.0,72.0 104.0,87.0" fill="#00ff41" fill-opacity=".16" stroke="#00ff41" stroke-width="2" filter="url(#glow)"/></g>
+<text x="78.0" y="107" text-anchor="middle" font-size="14" font-weight="800" fill="#e8ffec">01</text>
+<text x="78.0" y="158" text-anchor="middle" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#00ff41">RECON</text>
+<text x="78.0" y="176" text-anchor="middle" font-size="10" letter-spacing="1" fill="#4f7a5a">T1595</text>
+</g><g>
+<polygon class="bu1" style="opacity:0" points="228.0,117.0 202.0,132.0 176.0,117.0 176.0,87.0 202.0,72.0 228.0,87.0" fill="none" stroke="#00ff41" stroke-width="1.5"/>
+<polygon points="228.0,117.0 202.0,132.0 176.0,117.0 176.0,87.0 202.0,72.0 228.0,87.0" fill="#000" stroke="#4f7a5a" stroke-width="1.5"/>
+<g class="on1" style="opacity:0"><polygon points="228.0,117.0 202.0,132.0 176.0,117.0 176.0,87.0 202.0,72.0 228.0,87.0" fill="#00ff41" fill-opacity=".16" stroke="#00ff41" stroke-width="2" filter="url(#glow)"/></g>
+<text x="202.0" y="107" text-anchor="middle" font-size="14" font-weight="800" fill="#e8ffec">02</text>
+<text x="202.0" y="158" text-anchor="middle" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#00ff41">ENUMERATE</text>
+<text x="202.0" y="176" text-anchor="middle" font-size="10" letter-spacing="1" fill="#4f7a5a">T1046</text>
+</g><g>
+<polygon class="bu2" style="opacity:0" points="352.0,117.0 326.0,132.0 300.0,117.0 300.0,87.0 326.0,72.0 352.0,87.0" fill="none" stroke="#ff2a4d" stroke-width="1.5"/>
+<polygon points="352.0,117.0 326.0,132.0 300.0,117.0 300.0,87.0 326.0,72.0 352.0,87.0" fill="#000" stroke="#4f7a5a" stroke-width="1.5"/>
+<g class="on2" style="opacity:0"><polygon points="352.0,117.0 326.0,132.0 300.0,117.0 300.0,87.0 326.0,72.0 352.0,87.0" fill="#ff2a4d" fill-opacity=".16" stroke="#ff2a4d" stroke-width="2" filter="url(#glow)"/></g>
+<text x="326.0" y="107" text-anchor="middle" font-size="14" font-weight="800" fill="#e8ffec">03</text>
+<text x="326.0" y="158" text-anchor="middle" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#ff2a4d">EXPLOIT</text>
+<text x="326.0" y="176" text-anchor="middle" font-size="10" letter-spacing="1" fill="#4f7a5a">T1190</text>
+</g><g>
+<polygon class="bu3" style="opacity:0" points="476.0,117.0 450.0,132.0 424.0,117.0 424.0,87.0 450.0,72.0 476.0,87.0" fill="none" stroke="#ff2a4d" stroke-width="1.5"/>
+<polygon points="476.0,117.0 450.0,132.0 424.0,117.0 424.0,87.0 450.0,72.0 476.0,87.0" fill="#000" stroke="#4f7a5a" stroke-width="1.5"/>
+<g class="on3" style="opacity:0"><polygon points="476.0,117.0 450.0,132.0 424.0,117.0 424.0,87.0 450.0,72.0 476.0,87.0" fill="#ff2a4d" fill-opacity=".16" stroke="#ff2a4d" stroke-width="2" filter="url(#glow)"/></g>
+<text x="450.0" y="107" text-anchor="middle" font-size="14" font-weight="800" fill="#e8ffec">04</text>
+<text x="450.0" y="158" text-anchor="middle" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#ff2a4d">PRIV-ESC</text>
+<text x="450.0" y="176" text-anchor="middle" font-size="10" letter-spacing="1" fill="#4f7a5a">T1068</text>
+</g><g>
+<polygon class="bu4" style="opacity:0" points="600.0,117.0 574.0,132.0 548.0,117.0 548.0,87.0 574.0,72.0 600.0,87.0" fill="none" stroke="#ffb000" stroke-width="1.5"/>
+<polygon points="600.0,117.0 574.0,132.0 548.0,117.0 548.0,87.0 574.0,72.0 600.0,87.0" fill="#000" stroke="#4f7a5a" stroke-width="1.5"/>
+<g class="on4" style="opacity:0"><polygon points="600.0,117.0 574.0,132.0 548.0,117.0 548.0,87.0 574.0,72.0 600.0,87.0" fill="#ffb000" fill-opacity=".16" stroke="#ffb000" stroke-width="2" filter="url(#glow)"/></g>
+<text x="574.0" y="107" text-anchor="middle" font-size="14" font-weight="800" fill="#e8ffec">05</text>
+<text x="574.0" y="158" text-anchor="middle" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#ffb000">LATERAL</text>
+<text x="574.0" y="176" text-anchor="middle" font-size="10" letter-spacing="1" fill="#4f7a5a">T1021</text>
+</g><g>
+<polygon class="bu5" style="opacity:0" points="724.0,117.0 698.0,132.0 672.0,117.0 672.0,87.0 698.0,72.0 724.0,87.0" fill="none" stroke="#ffb000" stroke-width="1.5"/>
+<polygon points="724.0,117.0 698.0,132.0 672.0,117.0 672.0,87.0 698.0,72.0 724.0,87.0" fill="#000" stroke="#4f7a5a" stroke-width="1.5"/>
+<g class="on5" style="opacity:0"><polygon points="724.0,117.0 698.0,132.0 672.0,117.0 672.0,87.0 698.0,72.0 724.0,87.0" fill="#ffb000" fill-opacity=".16" stroke="#ffb000" stroke-width="2" filter="url(#glow)"/></g>
+<text x="698.0" y="107" text-anchor="middle" font-size="14" font-weight="800" fill="#e8ffec">06</text>
+<text x="698.0" y="158" text-anchor="middle" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#ffb000">OBJECTIVE</text>
+<text x="698.0" y="176" text-anchor="middle" font-size="10" letter-spacing="1" fill="#4f7a5a">TA0010</text>
+</g><g>
+<polygon class="bu6" style="opacity:0" points="848.0,117.0 822.0,132.0 796.0,117.0 796.0,87.0 822.0,72.0 848.0,87.0" fill="none" stroke="#00e5ff" stroke-width="1.5"/>
+<polygon points="848.0,117.0 822.0,132.0 796.0,117.0 796.0,87.0 822.0,72.0 848.0,87.0" fill="#000" stroke="#4f7a5a" stroke-width="1.5"/>
+<g class="on6" style="opacity:0"><polygon points="848.0,117.0 822.0,132.0 796.0,117.0 796.0,87.0 822.0,72.0 848.0,87.0" fill="#00e5ff" fill-opacity=".16" stroke="#00e5ff" stroke-width="2" filter="url(#glow)"/></g>
+<text x="822.0" y="107" text-anchor="middle" font-size="14" font-weight="800" fill="#e8ffec">07</text>
+<text x="822.0" y="158" text-anchor="middle" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#00e5ff">REPORT</text>
+<text x="822.0" y="176" text-anchor="middle" font-size="10" letter-spacing="1" fill="#4f7a5a">DEFENSE INTEL</text>
+</g>
+<g class="pkt"><circle cx="78" cy="102" r="6" fill="#e8ffec" filter="url(#glow)"/><circle cx="78" cy="102" r="12" fill="none" stroke="#e8ffec" stroke-opacity=".5"/></g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="376" viewBox="0 0 900 376" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono','Liberation Mono','Courier New',monospace" xml:space="preserve">
+<style>
+text{font-family:'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono','Liberation Mono','Courier New',monospace;white-space:pre}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes k1{0%,2.143%{opacity:0}2.714%,96.429%{opacity:1}98.214%,100%{opacity:0}}
+.k1{animation:k1 14.0s infinite}
+@keyframes k2{0%,2.143%{opacity:0}2.714%,96.429%{opacity:1}98.214%,100%{opacity:0}}
+.k2{animation:k2 14.0s infinite}
+@keyframes ty3{0%,3.929%{transform:translateX(0);opacity:1;animation-timing-function:steps(26,end)}11.071%{transform:translateX(210.6px);opacity:1}12.857%,100%{transform:translateX(210.6px);opacity:0}}.ty3{animation:ty3 14.0s infinite}
+@keyframes k4{0%,13.214%{opacity:0}13.786%,96.429%{opacity:1}98.214%,100%{opacity:0}}
+.k4{animation:k4 14.0s infinite}
+@keyframes k5{0%,14.643%{opacity:0}15.214%,96.429%{opacity:1}98.214%,100%{opacity:0}}
+.k5{animation:k5 14.0s infinite}
+@keyframes k6{0%,16.643%{opacity:0}17.214%,96.429%{opacity:1}98.214%,100%{opacity:0}}
+.k6{animation:k6 14.0s infinite}
+@keyframes k7{0%,18.643%{opacity:0}19.214%,96.429%{opacity:1}98.214%,100%{opacity:0}}
+.k7{animation:k7 14.0s infinite}
+@keyframes k8{0%,20.643%{opacity:0}21.214%,96.429%{opacity:1}98.214%,100%{opacity:0}}
+.k8{animation:k8 14.0s infinite}
+@keyframes k9{0%,22.643%{opacity:0}23.214%,96.429%{opacity:1}98.214%,100%{opacity:0}}
+.k9{animation:k9 14.0s infinite}
+@keyframes k10{0%,24.643%{opacity:0}25.214%,96.429%{opacity:1}98.214%,100%{opacity:0}}
+.k10{animation:k10 14.0s infinite}
+@keyframes k11{0%,26.643%{opacity:0}27.214%,96.429%{opacity:1}98.214%,100%{opacity:0}}
+.k11{animation:k11 14.0s infinite}
+@keyframes k12{0%,28.643%{opacity:0}29.214%,96.429%{opacity:1}98.214%,100%{opacity:0}}
+.k12{animation:k12 14.0s infinite}
+@keyframes k13{0%,31.714%{opacity:0}32.286%,96.429%{opacity:1}98.214%,100%{opacity:0}}
+.k13{animation:k13 14.0s infinite}
+@keyframes k14{0%,31.714%{opacity:0}32.286%,96.429%{opacity:1}98.214%,100%{opacity:0}}
+.k14{animation:k14 14.0s infinite}
+@keyframes k15{0%,35.286%{opacity:0}35.857%,96.429%{opacity:1}98.214%,100%{opacity:0}}
+.k15{animation:k15 14.0s infinite}
+@keyframes k16{0%,35.286%{opacity:0}35.857%,96.429%{opacity:1}98.214%,100%{opacity:0}}
+.k16{animation:k16 14.0s infinite}
+@keyframes sel{0%,36.714%{opacity:0;transform:translateY(0)}36.714%{opacity:1;transform:translateY(0px)}43.911%{opacity:1;transform:translateY(22px)}51.107%{opacity:1;transform:translateY(44px)}58.304%{opacity:1;transform:translateY(66px)}65.500%{opacity:1;transform:translateY(88px)}72.696%{opacity:1;transform:translateY(110px)}79.893%{opacity:1;transform:translateY(132px)}87.089%{opacity:1;transform:translateY(154px)}95.714%{opacity:1;transform:translateY(154px)}97.143%,100%{opacity:0;transform:translateY(154px)}}.sel{animation:sel 14.0s steps(1) infinite}
+</style>
+<defs><pattern id="crt" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity=".28"/></pattern></defs><rect x=".5" y=".5" width="899" height="375" rx="12" fill="#070a08" stroke="#00ff41" stroke-opacity=".38"/>
+<path d="M1 13 a12 12 0 0 1 12 -12 H887 a12 12 0 0 1 12 12 V38 H1 Z" fill="#0c120e"/>
+<line x1="1" y1="38.5" x2="899" y2="38.5" stroke="#00ff41" stroke-opacity=".25"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="42" cy="20" r="6" fill="#febc2e"/><circle cx="62" cy="20" r="6" fill="#28c840"/>
+<text x="450.0" y="24.5" text-anchor="middle" font-size="12" fill="#8fb39a">kunal@nuage: /arsenal</text>
+<text x="882" y="24.5" text-anchor="end" font-size="11" fill="#ff2a4d"><tspan class="blink">●</tspan> LIVE</text><rect class="sel" style="opacity:0" x="14" y="114" width="872" height="22" rx="3" fill="#00ff41" fill-opacity=".09" stroke="#00ff41" stroke-opacity=".35"/><g font-size="13.5"><text class="k1" style="opacity:0" x="22" y="64.0" ><tspan fill="#00ff41">┌──(</tspan><tspan fill="#00e5ff" font-weight="700">kunal㉿nuage</tspan><tspan fill="#00ff41">)-[</tspan><tspan fill="#e8ffec" font-weight="700">/arsenal</tspan><tspan fill="#00ff41">]</tspan></text>
+<g class="k2" style="opacity:0"><text x="22" y="86.0"><tspan fill="#00ff41">└─</tspan><tspan fill="#00e5ff" font-weight="700">$ </tspan></text><text x="54.4" y="86.0" fill="#e8ffec" textLength="210.6" lengthAdjust="spacing">tree -L 1 --tools /arsenal</text><g class="ty3"><rect x="53.4" y="73.5" width="228.1" height="19.5" fill="#070a08"/><rect x="54.4" y="74.5" width="8.1" height="16.5" fill="#00ff41"/></g></g>
+<text class="k4" style="opacity:0" x="22" y="108.0" ><tspan fill="#00e5ff" font-weight="700">/arsenal</tspan></text>
+<text class="k5" style="opacity:0" x="22" y="130.0" ><tspan fill="#4f7a5a">├── </tspan><tspan fill="#00ff41" font-weight="700">recon/        </tspan><tspan fill="#00e5ff">nmap</tspan><tspan fill="#4f7a5a">  ·  </tspan><tspan fill="#00e5ff">nessus</tspan><tspan fill="#4f7a5a">  ·  </tspan><tspan fill="#00e5ff">wireshark</tspan></text>
+<text class="k6" style="opacity:0" x="22" y="152.0" ><tspan fill="#4f7a5a">├── </tspan><tspan fill="#00ff41" font-weight="700">web-api/      </tspan><tspan fill="#ffb000">burp-suite</tspan><tspan fill="#4f7a5a">  ·  </tspan><tspan fill="#ffb000">owasp-zap</tspan><tspan fill="#4f7a5a">  ·  </tspan><tspan fill="#ffb000">sqlmap</tspan></text>
+<text class="k7" style="opacity:0" x="22" y="174.0" ><tspan fill="#4f7a5a">├── </tspan><tspan fill="#00ff41" font-weight="700">exploit/      </tspan><tspan fill="#ff2a4d">metasploit</tspan></text>
+<text class="k8" style="opacity:0" x="22" y="196.0" ><tspan fill="#4f7a5a">├── </tspan><tspan fill="#00ff41" font-weight="700">cloud/        </tspan><tspan fill="#00e5ff">aws</tspan><tspan fill="#4f7a5a">  ·  </tspan><tspan fill="#00e5ff">azure</tspan><tspan fill="#4f7a5a">  ·  </tspan><tspan fill="#00e5ff">gcp</tspan><tspan fill="#4f7a5a">  ·  </tspan><tspan fill="#00e5ff">docker</tspan></text>
+<text class="k9" style="opacity:0" x="22" y="218.0" ><tspan fill="#4f7a5a">├── </tspan><tspan fill="#00ff41" font-weight="700">ai-redteam/   </tspan><tspan fill="#c77dff">prompt-injection</tspan><tspan fill="#4f7a5a">  ·  </tspan><tspan fill="#c77dff">jailbreaks</tspan><tspan fill="#4f7a5a">  ·  </tspan><tspan fill="#c77dff">data-leakage</tspan></text>
+<text class="k10" style="opacity:0" x="22" y="240.0" ><tspan fill="#4f7a5a">├── </tspan><tspan fill="#00ff41" font-weight="700">lang/         </tspan><tspan fill="#ffb000">python</tspan><tspan fill="#4f7a5a">  ·  </tspan><tspan fill="#ffb000">bash</tspan><tspan fill="#4f7a5a">  ·  </tspan><tspan fill="#ffb000">javascript</tspan><tspan fill="#4f7a5a">  ·  </tspan><tspan fill="#ffb000">java</tspan></text>
+<text class="k11" style="opacity:0" x="22" y="262.0" ><tspan fill="#4f7a5a">├── </tspan><tspan fill="#00ff41" font-weight="700">os/           </tspan><tspan fill="#00ff41">kali-linux</tspan><tspan fill="#4f7a5a">  ·  </tspan><tspan fill="#00ff41">parrot-os</tspan></text>
+<text class="k12" style="opacity:0" x="22" y="284.0" ><tspan fill="#4f7a5a">└── </tspan><tspan fill="#00ff41" font-weight="700">frameworks/   </tspan><tspan fill="#e8ffec">OWASP-Top-10</tspan><tspan fill="#4f7a5a">  ·  </tspan><tspan fill="#e8ffec">MITRE-ATT&amp;CK</tspan><tspan fill="#4f7a5a">  ·  </tspan><tspan fill="#e8ffec">NIST</tspan><tspan fill="#4f7a5a">  ·  </tspan><tspan fill="#e8ffec">ISO-27001</tspan><tspan fill="#4f7a5a">  ·  </tspan><tspan fill="#e8ffec">PTES</tspan><tspan fill="#4f7a5a">  ·  </tspan><tspan fill="#e8ffec">CVE-research</tspan></text>
+<text class="k13" style="opacity:0" x="22" y="306.0" ><tspan fill="#00ff41"></tspan></text>
+<text class="k14" style="opacity:0" x="22" y="306.0" ><tspan fill="#8fb39a">8 directories, 26 weapons loaded  </tspan><tspan fill="#ff2a4d" font-weight="800" letter-spacing="2">[ ARMED ]</tspan></text>
+<text class="k15" style="opacity:0" x="22" y="328.0" ><tspan fill="#00ff41">┌──(</tspan><tspan fill="#00e5ff" font-weight="700">kunal㉿nuage</tspan><tspan fill="#00ff41">)-[</tspan><tspan fill="#e8ffec" font-weight="700">/arsenal</tspan><tspan fill="#00ff41">]</tspan></text>
+<g class="k16" style="opacity:0"><text x="22" y="350.0"><tspan fill="#00ff41">└─</tspan><tspan fill="#00e5ff" font-weight="700">$ </tspan></text><rect class="blink" x="54.4" y="338.5" width="8.1" height="16.5" fill="#00ff41"/></g></g><rect x="1" y="39" width="898" height="336" rx="11" fill="url(#crt)"/></svg>

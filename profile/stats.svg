@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono','Liberation Mono','Courier New',monospace" xml:space="preserve">
+<style>
+text{font-family:'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono','Liberation Mono','Courier New',monospace;white-space:pre}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes sp{to{transform:rotate(360deg)}}.sp{animation:sp 1.2s linear infinite;transform-box:fill-box;transform-origin:center}
+</style>
+
+<rect x=".5" y=".5" width="494" height="194" rx="10" fill="#060b07" stroke="#00ff41" stroke-opacity=".35" stroke-dasharray="6 6"/>
+<text x="247.5" y="81.5" text-anchor="middle" font-size="13" font-weight="800" letter-spacing="3" fill="#00ff41">OPERATOR TELEMETRY</text>
+<g transform="translate(155.5,101.5)"><circle class="sp" cx="0" cy="0" r="7" fill="none" stroke="#ffb000" stroke-width="2" stroke-dasharray="30 14"/></g>
+<text x="169.5" y="105.5" font-size="11.5" letter-spacing="1.5" fill="#ffb000">AWAITING FIRST SYNC<tspan class="blink">_</tspan></text>
+<text x="247.5" y="129.5" text-anchor="middle" font-size="10" fill="#4f7a5a">Actions → Refresh profile cards → Run workflow</text>
+</svg>
