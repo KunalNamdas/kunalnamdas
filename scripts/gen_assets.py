@@ -541,7 +541,7 @@ def arsenal():
     ]
     H = 80 + len(rows) * 50 + 20
     body = defs_common(u) + frame(W, H, u)
-    body += f'<text x="40" y="50" font-size="14" fill="{MUTED}" letter-spacing="2">$ tree /arsenal</text>'
+    body += f'<text x="40" y="50" font-size="14" fill="{MUTED}" letter-spacing="2">TOOLKIT · OPEN SOURCE FIRST · COMMERCIAL WHEN THE CLIENT LICENSES IT</text>'
     k = 0
     for r_i, (cat, tools) in enumerate(rows):
         y = 92 + r_i * 50
@@ -638,6 +638,131 @@ def footer():
     return svg(W, H, body, css, "Securing AI. Simulating adversaries. kunalnamdas.github.io")
 
 
+# ───────────────────────────────── section title bar ─────────────────────────────────
+def section(cmd, comment, idx, total):
+    W, H, u = 1200, 78, "s"
+    fs = 21
+    x0 = 62
+    full = cmd
+    w = mono_w(full, fs) + 4
+    T = 12.0
+    typed = len(full) * 0.05
+    body = (
+        f'<defs><linearGradient id="sl" x1="0" x2="1"><stop offset="0" stop-color="{RED}" stop-opacity="0"/>'
+        f'<stop offset=".5" stop-color="{RED2}"/><stop offset="1" stop-color="{RED}" stop-opacity="0"/></linearGradient></defs>'
+        f'<rect x="1" y="6" width="{W - 2}" height="{H - 12}" rx="12" fill="{PANEL}" stroke="{RED}" stroke-opacity="0.3"/>'
+        f'<rect x="1" y="6" width="5" height="{H - 12}" rx="2.5" fill="{RED}"/>'
+        f'<text x="30" y="{H / 2 + 7}" font-size="{fs}" font-weight="700" fill="{RED2}">$</text>'
+        f'<clipPath id="sc"><rect x="{x0}" y="10" height="{H - 20}" width="0">'
+        f'<animate attributeName="width" values="0;{w:.0f};{w:.0f}" keyTimes="0;{typed / T:.4f};1" dur="{T}s" repeatCount="indefinite"/></rect></clipPath>'
+        f'<text x="{x0}" y="{H / 2 + 7}" font-size="{fs}" font-weight="700" fill="{TEXT}" clip-path="url(#sc)" xml:space="preserve">{esc(full)}</text>'
+        f'<rect x="{x0 + w + 4:.0f}" y="{H / 2 - 12}" width="11" height="22" fill="{RED2}" class="cur"/>'
+        f'<text x="{x0 + w + 30:.0f}" y="{H / 2 + 6}" font-size="15" fill="{MUTED}">{esc(comment)}</text>'
+        f'<circle cx="{W - 150}" cy="{H / 2}" r="4.5" fill="{RED2}" class="blink"/>'
+        f'<text x="{W - 30}" y="{H / 2 + 5}" text-anchor="end" font-size="14" fill="{MUTED}">[ {idx:02d} / {total:02d} ]</text>'
+        f'<rect x="20" y="{H - 9}" width="260" height="2" fill="url(#sl)" class="run"/>'
+    )
+    css = (
+        ".cur{animation:cur 1s steps(1) infinite}@keyframes cur{50%{opacity:0}}"
+        ".blink{animation:blink 1.4s ease-in-out infinite}@keyframes blink{50%{opacity:.2}}"
+        f".run{{animation:run 4s ease-in-out infinite}}@keyframes run{{from{{transform:translateX(0)}}to{{transform:translateX({W - 300}px)}}}}"
+    )
+    return svg(W, H, body, css, f"$ {cmd}  {comment}")
+
+
+SECTIONS = [
+    ("whoami", "whoami --verbose", "# who breaks your AI before attackers do"),
+    ("engage", "./engage --target ai-app", "# live engagement · fictional target"),
+    ("impact", "cat impact.log", "# numbers, not adjectives"),
+    ("services", "ls /services", "# click a card to open the service"),
+    ("methodology", "cat methodology.md", "# how every engagement runs"),
+    ("recognition", "cat recognition.log", "# certification · disclosure · community"),
+    ("research", "ls ~/research --featured", "# open-source, authorised use only"),
+    ("arsenal", "tree /arsenal", "# tools used where the engagement calls for them"),
+    ("graph", "git log --graph", "# contribution graph, redrawn daily"),
+    ("connect", "ping --connect", "# reply within 24 hours"),
+]
+
+
+# ───────────────────────────────── whoami dossier ─────────────────────────────────
+def whoami():
+    W, H, u = 1200, 450, "w"
+    body = defs_common(u) + frame(W, H, u, glow=(1040, 120, 280)) + scanline(W, H, u, 7)
+    para = [
+        ("I'm ", TEXT), ("Kunal Namdas", REDL), (", an offensive security specialist from Maharashtra, India.", TEXT),
+    ]
+    lines = [
+        [("I'm ", TEXT), ("Kunal Namdas", REDL), (", offensive security specialist · Maharashtra, India.", TEXT)],
+        [("I break ", MUTED), ("LLM apps, AI agents, RAG pipelines and MCP integrations", TEXT), (" before", MUTED)],
+        [("attackers do, and bring the same mindset to ", MUTED), ("red teaming", TEXT), (" and ", MUTED), ("web, API,", TEXT)],
+        [("network and cloud penetration testing", TEXT), (".", MUTED)],
+    ]
+    fs = 19
+    body += f'<text x="44" y="60" font-size="14" fill="{MUTED}" letter-spacing="2">OPERATOR DOSSIER · FILE KN-0x01</text>'
+    body += f'<text x="{W - 44}" y="60" text-anchor="end" font-size="14" fill="{REDL}" letter-spacing="2">STATUS: AVAILABLE</text>'
+    for i, segs in enumerate(lines):
+        y = 112 + i * 34
+        spans = "".join(f'<tspan fill="{c}">{esc(t)}</tspan>' for t, c in segs)
+        body += f'<text x="44" y="{y}" font-size="{fs}" class="ln" style="animation-delay:{0.2 + i * 0.25:.2f}s" xml:space="preserve">{spans}</text>'
+    rows = [
+        ("FOCUS", "AI / LLM pentesting · AI red teaming · Agentic AI & MCP · RAG"),
+        ("ALSO", "Red teaming · Web & API · Network & AD · Cloud · Mobile"),
+        ("PROMISE", "Manual-first · proof of impact · fix-ready reports · free retest"),
+        ("REPORTS", "Free sample VAPT report for every service — read before you hire"),
+        ("TEACHING", "Security videos on YouTube · Computer.Comrades"),
+        ("CONTACT", "kunaalnamdas@gmail.com · reply within 24 hours · NDA by default"),
+    ]
+    y0 = 270
+    body += f'<line x1="44" y1="{y0 - 26}" x2="{W - 44}" y2="{y0 - 26}" stroke="{LINE}"/>'
+    for i, (k, v) in enumerate(rows):
+        y = y0 + i * 30
+        d = 1.2 + i * 0.18
+        body += (
+            f'<g class="ln" style="animation-delay:{d:.2f}s">'
+            f'<rect x="44" y="{y - 15}" width="8" height="8" fill="{RED2}" transform="rotate(45 48 {y - 11})"/>'
+            f'<text x="66" y="{y - 4}" font-size="15" font-weight="700" fill="{REDL}" letter-spacing="1.5">{k}</text>'
+            f'<text x="190" y="{y - 4}" font-size="16" fill="{TEXT}">{esc(v)}</text></g>'
+        )
+    css = ".ln{animation:ln .7s ease-out both}@keyframes ln{from{opacity:0;transform:translateX(-12px)}}"
+    return svg(W, H, body, css, "Kunal Namdas, offensive security specialist from Maharashtra, India. Breaks LLM apps, AI agents, RAG pipelines and MCP integrations before attackers do; also red teaming and web, API, network and cloud penetration testing. Manual-first, proof of impact, free retest. kunaalnamdas@gmail.com")
+
+
+# ───────────────────────────────── repo cards ─────────────────────────────────
+def repo_card(name, lines, tag, icon):
+    W, H, u = 590, 192, "rp"
+    body = defs_common(u) + frame(W, H, u, radius=16)
+    nm = name if len(name) <= 30 else name[:29] + "…"
+    body += (
+        f'<g transform="translate(44 50)" fill="none" stroke="{REDL}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">{ICONS[icon]}</g>'
+        f'<text x="84" y="47" font-size="13" fill="{DIM}">KunalNamdas /</text>'
+        f'<text x="84" y="70" font-size="19" font-weight="700" fill="{TEXT}">{esc(nm)}</text>'
+    )
+    for i, l in enumerate(lines):
+        body += f'<text x="30" y="{106 + i * 21}" font-size="14" fill="{MUTED}">{esc(l)}</text>'
+    tw = mono_w(tag, 12) + 22
+    body += (
+        f'<rect x="40" y="{H - 50}" width="{tw:.0f}" height="22" rx="11" fill="{RED}" fill-opacity="0.12" stroke="{RED}" stroke-opacity="0.5"/>'
+        f'<text x="51" y="{H - 35}" font-size="12" fill="{REDL}">{esc(tag)}</text>'
+        f'<text x="{W - 40}" y="{H - 34}" text-anchor="end" font-size="13" fill="{REDL}" class="arrow">OPEN REPO →</text>'
+        f'<rect x="2" y="{H - 4}" width="120" height="2" fill="{RED2}" class="run"/>'
+    )
+    css = (
+        ".arrow{animation:nudge 2s ease-in-out infinite}@keyframes nudge{50%{transform:translateX(4px)}}"
+        f".run{{animation:run 3.5s ease-in-out infinite alternate}}@keyframes run{{to{{transform:translateX({W - 124}px)}}}}"
+    )
+    return svg(W, H, body, css, f"{name}: {' '.join(lines)}")
+
+
+REPOS = [
+    ("AI-APPLICATION-ATTACK-MAPS", ["Attack maps for LLMs, agents, chatbots, GenAI,", "vision and speech AI for manual pentesting."], "AI SECURITY", "chip"),
+    ("ATTACK-MAPS-FOR-EVERY-INDUSTRY", ["Real-world application flows and attack", "surfaces mapped across industries."], "METHODOLOGY", "net"),
+    ("OWASP-TOP-10-MASTER-GUIDE", ["OWASP Top 10 explained with real attack", "scenarios and pentest checklists."], "WEB SECURITY", "code"),
+    ("DorkHunter", ["Automated Google dork searches with", "multi-format export.  ★ 5"], "PYTHON · OSINT", "target"),
+    ("DomainInspector", ["WHOIS, DNS, TLS, headers, geolocation and", "subdomain recon in one script."], "PYTHON · RECON", "globe"),
+    ("CORSExploit-POC", ["Proof of concept for exploiting CORS", "misconfigurations."], "PYTHON · WEB", "skull"),
+]
+
+
 def write(name, content):
     with open(os.path.join(OUT, name), "w", encoding="utf-8", newline="\n") as f:
         f.write(content)
@@ -661,6 +786,19 @@ def main():
         ("email", "EMAIL ME", "@"),
         ("x", "X / TWITTER", "𝕏"),
         ("instagram", "INSTAGRAM", "◎"),
+    ]:
+        write(f"btn-{name}.svg", button(label, glyph))
+    write("whoami.svg", whoami())
+    for i, (name, cmd, comment) in enumerate(SECTIONS, 1):
+        write(f"sec-{name}.svg", section(cmd, comment, i, len(SECTIONS)))
+    for name, lines, tag, icon in REPOS:
+        write(f"repo-{name.lower()}.svg", repo_card(name, lines, tag, icon))
+    for name, label, glyph in [
+        ("reports", "SAMPLE REPORTS", "↗"),
+        ("hire", "HIRE ME", "↗"),
+        ("verify", "VERIFY CRTOM", "✓"),
+        ("reviews", "CLIENT REVIEWS", "★"),
+        ("projects", "ALL PROJECTS", "↗"),
     ]:
         write(f"btn-{name}.svg", button(label, glyph))
     write("footer.svg", footer())
