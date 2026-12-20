@@ -1,0 +1,38 @@
+name: Red contribution snake
+
+# Redraws profile/snake.svg (red on black) from the contribution graph every day.
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ["profile/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#ff2a2a&color_dots=#161b22,#4a0606,#7a0a0a,#b30500,#ff2a2a
+      - name: Commit snake
+        run: |
+          mkdir -p profile
+          cp dist/snake.svg profile/snake.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/snake.svg
+          git diff --cached --quiet || git commit -m "Update contribution snake [skip ci]"
+          git push
